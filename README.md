@@ -34,6 +34,7 @@
 | [0039-combination-sum](https://github.com/HimanshuYdvv912/Leetcode-Problems/tree/master/0039-combination-sum) |
 | [0622-design-circular-queue](https://github.com/HimanshuYdvv912/Leetcode-Problems/tree/master/0622-design-circular-queue) |
 | [0641-design-circular-deque](https://github.com/HimanshuYdvv912/Leetcode-Problems/tree/master/0641-design-circular-deque) |
+| [1046-last-stone-weight](https://github.com/HimanshuYdvv912/Leetcode-Problems/tree/master/1046-last-stone-weight) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/HimanshuYdvv912/Leetcode-Problems/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2574-left-and-right-sum-differences](https://github.com/HimanshuYdvv912/Leetcode-Problems/tree/master/2574-left-and-right-sum-differences) |
 | [2828-check-if-a-string-is-an-acronym-of-words](https://github.com/HimanshuYdvv912/Leetcode-Problems/tree/master/2828-check-if-a-string-is-an-acronym-of-words) |
@@ -113,6 +114,7 @@
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/HimanshuYdvv912/Leetcode-Problems/tree/master/0023-merge-k-sorted-lists) |
+| [1046-last-stone-weight](https://github.com/HimanshuYdvv912/Leetcode-Problems/tree/master/1046-last-stone-weight) |
 ## Merge Sort
 |  |
 | ------- |
