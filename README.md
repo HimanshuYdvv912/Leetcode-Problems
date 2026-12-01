@@ -33,6 +33,7 @@
 | ------- |
 | [0039-combination-sum](https://github.com/HimanshuYdvv912/Leetcode-Problems/tree/master/0039-combination-sum) |
 | [0622-design-circular-queue](https://github.com/HimanshuYdvv912/Leetcode-Problems/tree/master/0622-design-circular-queue) |
+| [0641-design-circular-deque](https://github.com/HimanshuYdvv912/Leetcode-Problems/tree/master/0641-design-circular-deque) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/HimanshuYdvv912/Leetcode-Problems/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2574-left-and-right-sum-differences](https://github.com/HimanshuYdvv912/Leetcode-Problems/tree/master/2574-left-and-right-sum-differences) |
 | [2828-check-if-a-string-is-an-acronym-of-words](https://github.com/HimanshuYdvv912/Leetcode-Problems/tree/master/2828-check-if-a-string-is-an-acronym-of-words) |
@@ -82,6 +83,7 @@
 | [0206-reverse-linked-list](https://github.com/HimanshuYdvv912/Leetcode-Problems/tree/master/0206-reverse-linked-list) |
 | [0237-delete-node-in-a-linked-list](https://github.com/HimanshuYdvv912/Leetcode-Problems/tree/master/0237-delete-node-in-a-linked-list) |
 | [0622-design-circular-queue](https://github.com/HimanshuYdvv912/Leetcode-Problems/tree/master/0622-design-circular-queue) |
+| [0641-design-circular-deque](https://github.com/HimanshuYdvv912/Leetcode-Problems/tree/master/0641-design-circular-deque) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/HimanshuYdvv912/Leetcode-Problems/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 ## Backtracking
 |  |
@@ -156,8 +158,10 @@
 |  |
 | ------- |
 | [0622-design-circular-queue](https://github.com/HimanshuYdvv912/Leetcode-Problems/tree/master/0622-design-circular-queue) |
+| [0641-design-circular-deque](https://github.com/HimanshuYdvv912/Leetcode-Problems/tree/master/0641-design-circular-deque) |
 ## Queue
 |  |
 | ------- |
 | [0622-design-circular-queue](https://github.com/HimanshuYdvv912/Leetcode-Problems/tree/master/0622-design-circular-queue) |
+| [0641-design-circular-deque](https://github.com/HimanshuYdvv912/Leetcode-Problems/tree/master/0641-design-circular-deque) |
 <!---LeetCode Topics End-->
