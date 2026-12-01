@@ -138,6 +138,7 @@
 |  |
 | ------- |
 | [1006-clumsy-factorial](https://github.com/HimanshuYdvv912/Leetcode-Problems/tree/master/1006-clumsy-factorial) |
+| [1603-design-parking-system](https://github.com/HimanshuYdvv912/Leetcode-Problems/tree/master/1603-design-parking-system) |
 ## String Matching
 |  |
 | ------- |
@@ -159,9 +160,14 @@
 | ------- |
 | [0622-design-circular-queue](https://github.com/HimanshuYdvv912/Leetcode-Problems/tree/master/0622-design-circular-queue) |
 | [0641-design-circular-deque](https://github.com/HimanshuYdvv912/Leetcode-Problems/tree/master/0641-design-circular-deque) |
+| [1603-design-parking-system](https://github.com/HimanshuYdvv912/Leetcode-Problems/tree/master/1603-design-parking-system) |
 ## Queue
 |  |
 | ------- |
 | [0622-design-circular-queue](https://github.com/HimanshuYdvv912/Leetcode-Problems/tree/master/0622-design-circular-queue) |
 | [0641-design-circular-deque](https://github.com/HimanshuYdvv912/Leetcode-Problems/tree/master/0641-design-circular-deque) |
+## Counting
+|  |
+| ------- |
+| [1603-design-parking-system](https://github.com/HimanshuYdvv912/Leetcode-Problems/tree/master/1603-design-parking-system) |
 <!---LeetCode Topics End-->
