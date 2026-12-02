@@ -44,6 +44,7 @@
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/HimanshuYdvv912/Leetcode-Problems/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0649-dota2-senate](https://github.com/HimanshuYdvv912/Leetcode-Problems/tree/master/0649-dota2-senate) |
 | [1544-make-the-string-great](https://github.com/HimanshuYdvv912/Leetcode-Problems/tree/master/1544-make-the-string-great) |
 | [2828-check-if-a-string-is-an-acronym-of-words](https://github.com/HimanshuYdvv912/Leetcode-Problems/tree/master/2828-check-if-a-string-is-an-acronym-of-words) |
 ## Bit Manipulation
@@ -168,8 +169,13 @@
 | ------- |
 | [0622-design-circular-queue](https://github.com/HimanshuYdvv912/Leetcode-Problems/tree/master/0622-design-circular-queue) |
 | [0641-design-circular-deque](https://github.com/HimanshuYdvv912/Leetcode-Problems/tree/master/0641-design-circular-deque) |
+| [0649-dota2-senate](https://github.com/HimanshuYdvv912/Leetcode-Problems/tree/master/0649-dota2-senate) |
 ## Counting
 |  |
 | ------- |
 | [1603-design-parking-system](https://github.com/HimanshuYdvv912/Leetcode-Problems/tree/master/1603-design-parking-system) |
+## Greedy
+|  |
+| ------- |
+| [0649-dota2-senate](https://github.com/HimanshuYdvv912/Leetcode-Problems/tree/master/0649-dota2-senate) |
 <!---LeetCode Topics End-->
