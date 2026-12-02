@@ -34,6 +34,7 @@
 | [0039-combination-sum](https://github.com/HimanshuYdvv912/Leetcode-Problems/tree/master/0039-combination-sum) |
 | [0622-design-circular-queue](https://github.com/HimanshuYdvv912/Leetcode-Problems/tree/master/0622-design-circular-queue) |
 | [0641-design-circular-deque](https://github.com/HimanshuYdvv912/Leetcode-Problems/tree/master/0641-design-circular-deque) |
+| [0950-reveal-cards-in-increasing-order](https://github.com/HimanshuYdvv912/Leetcode-Problems/tree/master/0950-reveal-cards-in-increasing-order) |
 | [1046-last-stone-weight](https://github.com/HimanshuYdvv912/Leetcode-Problems/tree/master/1046-last-stone-weight) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/HimanshuYdvv912/Leetcode-Problems/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2574-left-and-right-sum-differences](https://github.com/HimanshuYdvv912/Leetcode-Problems/tree/master/2574-left-and-right-sum-differences) |
@@ -131,6 +132,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0950-reveal-cards-in-increasing-order](https://github.com/HimanshuYdvv912/Leetcode-Problems/tree/master/0950-reveal-cards-in-increasing-order) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/HimanshuYdvv912/Leetcode-Problems/tree/master/1385-find-the-distance-value-between-two-arrays) |
 ## Stack
 |  |
@@ -140,6 +142,7 @@
 ## Simulation
 |  |
 | ------- |
+| [0950-reveal-cards-in-increasing-order](https://github.com/HimanshuYdvv912/Leetcode-Problems/tree/master/0950-reveal-cards-in-increasing-order) |
 | [1006-clumsy-factorial](https://github.com/HimanshuYdvv912/Leetcode-Problems/tree/master/1006-clumsy-factorial) |
 | [1603-design-parking-system](https://github.com/HimanshuYdvv912/Leetcode-Problems/tree/master/1603-design-parking-system) |
 ## String Matching
@@ -170,6 +173,7 @@
 | [0622-design-circular-queue](https://github.com/HimanshuYdvv912/Leetcode-Problems/tree/master/0622-design-circular-queue) |
 | [0641-design-circular-deque](https://github.com/HimanshuYdvv912/Leetcode-Problems/tree/master/0641-design-circular-deque) |
 | [0649-dota2-senate](https://github.com/HimanshuYdvv912/Leetcode-Problems/tree/master/0649-dota2-senate) |
+| [0950-reveal-cards-in-increasing-order](https://github.com/HimanshuYdvv912/Leetcode-Problems/tree/master/0950-reveal-cards-in-increasing-order) |
 ## Counting
 |  |
 | ------- |
