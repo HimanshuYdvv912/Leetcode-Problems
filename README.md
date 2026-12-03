@@ -31,6 +31,7 @@
 ## Array
 |  |
 | ------- |
+| [0015-3sum](https://github.com/HimanshuYdvv912/Leetcode-Problems/tree/master/0015-3sum) |
 | [0039-combination-sum](https://github.com/HimanshuYdvv912/Leetcode-Problems/tree/master/0039-combination-sum) |
 | [0622-design-circular-queue](https://github.com/HimanshuYdvv912/Leetcode-Problems/tree/master/0622-design-circular-queue) |
 | [0641-design-circular-deque](https://github.com/HimanshuYdvv912/Leetcode-Problems/tree/master/0641-design-circular-deque) |
@@ -102,6 +103,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0015-3sum](https://github.com/HimanshuYdvv912/Leetcode-Problems/tree/master/0015-3sum) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/HimanshuYdvv912/Leetcode-Problems/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/HimanshuYdvv912/Leetcode-Problems/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0061-rotate-list](https://github.com/HimanshuYdvv912/Leetcode-Problems/tree/master/0061-rotate-list) |
@@ -135,6 +137,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/HimanshuYdvv912/Leetcode-Problems/tree/master/0015-3sum) |
 | [0950-reveal-cards-in-increasing-order](https://github.com/HimanshuYdvv912/Leetcode-Problems/tree/master/0950-reveal-cards-in-increasing-order) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/HimanshuYdvv912/Leetcode-Problems/tree/master/1385-find-the-distance-value-between-two-arrays) |
 ## Stack
