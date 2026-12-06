@@ -15,6 +15,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0119-pascals-triangle-ii](https://github.com/HimanshuYdvv912/Leetcode-Problems/tree/master/0119-pascals-triangle-ii) |
 | [0509-fibonacci-number](https://github.com/HimanshuYdvv912/Leetcode-Problems/tree/master/0509-fibonacci-number) |
 ## Recursion
 |  |
@@ -33,6 +34,7 @@
 | ------- |
 | [0015-3sum](https://github.com/HimanshuYdvv912/Leetcode-Problems/tree/master/0015-3sum) |
 | [0039-combination-sum](https://github.com/HimanshuYdvv912/Leetcode-Problems/tree/master/0039-combination-sum) |
+| [0119-pascals-triangle-ii](https://github.com/HimanshuYdvv912/Leetcode-Problems/tree/master/0119-pascals-triangle-ii) |
 | [0622-design-circular-queue](https://github.com/HimanshuYdvv912/Leetcode-Problems/tree/master/0622-design-circular-queue) |
 | [0641-design-circular-deque](https://github.com/HimanshuYdvv912/Leetcode-Problems/tree/master/0641-design-circular-deque) |
 | [0950-reveal-cards-in-increasing-order](https://github.com/HimanshuYdvv912/Leetcode-Problems/tree/master/0950-reveal-cards-in-increasing-order) |
